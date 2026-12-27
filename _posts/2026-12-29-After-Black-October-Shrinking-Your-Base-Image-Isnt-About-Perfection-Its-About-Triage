@@ -1,5 +1,3 @@
-# After Black October, Shrinking Your Base Image Isn’t About Perfection—It’s About Triage
-
 If you shipped production software through October 2026, you probably remember the feeling of opening a vulnerability dashboard and wondering which fire to put out first. "Black October" wasn't a single bad patch day—it was a pileup of critical disclosures hitting runtimes, infrastructure, and supply chains in rapid succession. At the same time, automated scanners and AI-assisted tooling shrank the gap between disclosure and active probing from weeks to hours.
 
 When that much noise lands at once, the bottleneck isn't just *patching*. It's figuring out what is actually exposed.
